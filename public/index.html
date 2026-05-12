@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>sysmon – System Monitor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>sysmon</h1>
+            <span class="subtitle">Real-time system monitor</span>
+        </header>
+        <div class="stats-grid">
+            <div class="card">
+                <h2>CPU</h2>
+                <div class="bar-container">
+                    <div id="cpu-bar" class="bar"></div>
+                </div>
+                <span id="cpu-text" class="value">0%</span>
+            </div>
+            <div class="card">
+                <h2>Memory</h2>
+                <div class="bar-container">
+                    <div id="mem-bar" class="bar"></div>
+                </div>
+                <span id="mem-text" class="value">0%</span>
+            </div>
+            <div class="card">
+                <h2>Load Average</h2>
+                <div class="load-values">
+                    <span>1m: <strong id="load1">0.00</strong></span>
+                    <span>5m: <strong id="load5">0.00</strong></span>
+                    <span>15m: <strong id="load15">0.00</strong></span>
+                </div>
+            </div>
+        </div>
+        <div class="processes">
+            <h2>Top Processes</h2>
+            <table id="proc-table">
+                <thead>
+                    <tr>
+                        <th>PID</th>
+                        <th>Name</th>
+                        <th>CPU%</th>
+                        <th>Mem%</th>
+                        <th>Memory</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
